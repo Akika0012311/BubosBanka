@@ -1,1 +1,2 @@
 # BubosBanka
+## Komáromi Ákos Bendegúz
